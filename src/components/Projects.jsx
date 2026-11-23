@@ -27,7 +27,7 @@ Kubernetes cluster setup, monitoring with Prometheus and Grafana, and Bash/Pytho
     },
     {
       id: 3,
-      title: "MLOps Engineering (Need to update)",
+      title: "MLOps Engineering ",
       description: `A focused MLOps repository demonstrating AI production engineering fundamentals by
 applying DevOps practices to the MLOps lifecycle, including CI/CD for ML workflows, automation, model
 deployment concepts, experiment tracking, and monitoring ML systems using cloud‑native and Kubernetes‑based platforms..`,
