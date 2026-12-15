@@ -27,7 +27,7 @@ const Footer = ({ visibleElements }) => {
             LinkedIn ↗
           </a>
           <a
-            href="mailto:manojkumar.borra@infosys.com"
+            href="mailto:manojborra456@gmail.com"
             className="hover:text-amber-300 transition-all duration-300 text-lg hover:scale-110 inline-block"
           >
             Email ↗

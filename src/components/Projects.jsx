@@ -3,7 +3,7 @@ import React from "react";
 const Projects = ({ darkMode, visibleElements }) => {
   const projects = [
     {
-      id: 1,
+      id: 2,
       title: "DevOps Engineering Playground",
       description: `A hands-on DevOps repository showcasing real-world implementations of cloud infrastructure
 automation, CI/CD pipelines, containerization, Kubernetes operations, and observability.
@@ -14,7 +14,7 @@ Kubernetes cluster setup, monitoring with Prometheus and Grafana, and Bash/Pytho
       github: "https://github.com/manoj239/AllDevSecops",
     },
     {
-      id: 2,
+      id: 1,
       title: "Generative AI & Agentic AI Engineering",
       description: `A hands-on repository covering Generative AI and Agentic AI development, including
   LLM fundamentals, prompt engineering, Hugging Face Transformers, tokenization, embeddings, 

@@ -1,8 +1,9 @@
 import React from "react";
-import { getExperienceText } from '../utils/experience';
+import { getExperienceText } from "../utils/experience";
 
 const About = ({ darkMode, visibleElements }) => {
   const experienceText = getExperienceText();
+
   return (
     <section
       id="about"
@@ -21,7 +22,8 @@ const About = ({ darkMode, visibleElements }) => {
         </h2>
 
         <div className="space-y-6 text-lg leading-relaxed">
-          {/* Paragraph 1 */}
+
+          {/* Paragraph 1: Professional Introduction */}
           <p
             data-animate-id="about-p1"
             className={`scroll-reveal-left transition-colors duration-500 ${
@@ -37,16 +39,16 @@ const About = ({ darkMode, visibleElements }) => {
             >
               Senior Associate Consultant with {experienceText}
             </span>{" "}
-            including experience across{" "}
+            of experience across{" "}
             <span className="font-bold text-orange-500">
-              Generative AI, Agentic AI, AWS Cloud, and DevOps
-            </span>
-            . My journey has involved working on cloud platforms, knowledge-driven applications, 
-            workflow orchestration, and enterprise integrations that help organizations improve 
-            efficiency and accelerate innovation..
+              Cloud Engineering, DevOps, Generative AI, and Agentic AI.
+            </span>{" "}
+            My expertise lies in designing and developing intelligent
+            applications that combine AI capabilities with enterprise
+            automation to solve real-world business challenges.
           </p>
 
-          {/* Paragraph 2 */}
+          {/* Paragraph 2: AI and Agentic AI Experience */}
           <p
             data-animate-id="about-p2"
             className={`scroll-reveal-right transition-colors duration-500 ${
@@ -54,16 +56,18 @@ const About = ({ darkMode, visibleElements }) => {
             } ${visibleElements.has("about-p2") ? "visible" : ""}`}
             style={{ transitionDelay: "0.2s" }}
           >
-            I have contributed to{" "}
+            I've worked on{" "}
             <span className="font-bold text-orange-500">
-              AI assistants, enterprise knowledge retrieval platforms, intelligent
-              decision-support systems, and AI-powered automation solutions
+              RAG-based knowledge retrieval systems, AI-powered incident
+              investigation and remediation, multi-agent workflows,
+              and intelligent automation solutions.
             </span>{" "}
-            using LLMs, RAG, LangChain, LangGraph, CrewAI, AWS Bedrock, embeddings,
-            vector databases, tool calling, and multi-agent workflows.
+            My technical experience includes LLMs, embeddings, vector
+            databases, LangChain, LangGraph, CrewAI, AWS Bedrock,
+            MCP, and enterprise API integrations.
           </p>
 
-          {/* Paragraph 3 */}
+          {/* Paragraph 3: Cloud, DevOps and Continuous Learning */}
           <p
             data-animate-id="about-p3"
             className={`scroll-reveal-left transition-colors duration-500 ${
@@ -71,22 +75,24 @@ const About = ({ darkMode, visibleElements }) => {
             } ${visibleElements.has("about-p3") ? "visible" : ""}`}
             style={{ transitionDelay: "0.3s" }}
           >
-            My experience with{" "}
+            Beyond AI, I bring hands-on experience in{" "}
             <span
               className={`font-bold transition-colors duration-500 ${
                 darkMode ? "text-slate-100" : "text-slate-900"
               }`}
             >
-              Infrastructure as Code, containerization, CI/CD, observability, cloud
-              operations, and automation
+              AWS Cloud, Infrastructure as Code, containerization,
+              CI/CD, observability, and cloud automation.
             </span>{" "}
-            enables me to build scalable, reliable, and production-ready solutions.
-            I continuously explore technologies such as{" "}
+            I'm also exploring advanced AI evaluation and orchestration
+            approaches using{" "}
             <span className="font-bold text-orange-500">
-              MCP, n8n, LangSmith, RAGAS, and advanced Agentic AI frameworks
+              RAGAS, LangSmith, and n8n,
             </span>{" "}
-            to solve real-world business challenges through intelligent and practical solutions.
+            with a focus on building reliable, scalable, and
+            production-ready AI solutions.
           </p>
+
         </div>
       </div>
     </section>

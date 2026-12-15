@@ -24,14 +24,24 @@ const Work = ({ darkMode, visibleElements }) => {
           } ${visibleElements.has("work-text") ? "visible" : ""}`}
           style={{ transitionDelay: "0.1s" }}
         >
-          I specialize in Generative AI, Agentic AI, AWS Cloud, and DevOps, with experience in 
-          knowledge retrieval, multi-agent workflows, platform automation, and enterprise 
-          integrations using LangChain, LangGraph, CrewAI, AWS Bedrock, MCP, and n8n. With a strong
-          foundation in cloud operations and automation, I focus on applying AI and engineering 
-          practices to simplify complex processes, improve access to information, and deliver 
-          practical business outcomes. I'm passionate about the intersection of AI, cloud 
-          technologies, and automation. If you'd like to discuss ideas, technology, or potential 
-          collaboration opportunities, let's connect 😊.
+          My journey began with cloud infrastructure, DevOps, 
+          and automation, where I built a strong foundation in 
+          developing reliable and scalable systems. Over time,
+          I expanded into Generative AI and Agentic AI, 
+          specializing in intelligent applications that combine
+          knowledge retrieval, autonomous agents, multi-agent
+          workflows, and enterprise integrations. Today, I
+          bring together AI engineering, AWS Cloud, and DevOps 
+          expertise to build practical solutions using
+          LangChain, LangGraph, CrewAI, AWS Bedrock, MCP,
+          and n8n. My focus is on simplifying complex 
+          processes, improving operational efficiency, and 
+          delivering meaningful business outcomes through 
+          intelligent automation. I'm passionate about the 
+          intersection of AI, cloud technologies, and 
+          automation. If you'd like to exchange ideas, explore
+          emerging technologies, or discuss potential 
+          collaborations, let's connect! 😊...
         </p>
       </div>
     </section>

@@ -21,9 +21,11 @@ const Home = ({ darkMode }) => {
               darkMode ? "text-slate-300" : "text-slate-700"
             }`}
           >
-           Building intelligent AI solutions with Generative AI, Agentic AI, AWS Cloud, and DevOps.
-           Experienced in developing RAG applications, AI agents, and enterprise automation using
-           LangChain, LangGraph, n8n, AWS Bedrock, and MCP..
+           AI Engineer specializing in Generative AI, Agentic AI,
+           and intelligent automation. I build enterprise-ready RAG 
+           applications, AI agents, and multi-agent workflows by
+           combining LLMs, AWS Cloud, and DevOps practices to solve 
+           real-world business challenges..
             </p>
         </div>
       </div>
