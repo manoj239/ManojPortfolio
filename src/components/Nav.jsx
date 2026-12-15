@@ -41,7 +41,7 @@ const Nav = ({ darkMode, setDarkMode, setMenuOpen }) => {
             )}
           </button>
           <a
-            href="mailto:manojkumar.borra@infosys.com"
+            href="mailto: manojborra54@gmail.com"
             className="px-8 py-2 bg-gradient-to-r from-orange-500 to-amber-500 text-white rounded-full hover:from-orange-600 hover:to-amber-600 transition-all duration-300 hover:-translate-y-0.5 shadow-md hover:shadow-xl hover:scale-105"
           >
             Hire Me
