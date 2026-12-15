@@ -2,18 +2,7 @@ import React from "react";
 
 const Projects = ({ darkMode, visibleElements }) => {
   const projects = [
-    {
-      id: 2,
-      title: "DevOps Engineering Playground",
-      description: `A hands-on DevOps repository showcasing real-world implementations of cloud infrastructure
-automation, CI/CD pipelines, containerization, Kubernetes operations, and observability.
-Includes Terraform IaC, Ansible playbooks, GitHub Actions workflows, Docker-based pipelines,
-Kubernetes cluster setup, monitoring with Prometheus and Grafana, and Bash/Python automation scripts.`,
-      icon: "⚙️",
-      demo: null, // DevOps repos usually don’t have live demos
-      github: "https://github.com/manoj239/AllDevSecops",
-    },
-    {
+     {
       id: 1,
       title: "Generative AI & Agentic AI Engineering",
       description: `A hands-on repository covering Generative AI and Agentic AI development, including
@@ -24,6 +13,17 @@ Kubernetes cluster setup, monitoring with Prometheus and Grafana, and Bash/Pytho
       icon: "🧠",
       demo: null,
       github: "https://github.com/manoj239/GEN-AGENTICAI.git",
+    },
+    {
+      id: 2,
+      title: "DevOps Engineering Playground",
+      description: `A hands-on DevOps repository showcasing real-world implementations of cloud infrastructure
+automation, CI/CD pipelines, containerization, Kubernetes operations, and observability.
+Includes Terraform IaC, Ansible playbooks, GitHub Actions workflows, Docker-based pipelines,
+Kubernetes cluster setup, monitoring with Prometheus and Grafana, and Bash/Python automation scripts.`,
+      icon: "⚙️",
+      demo: null, // DevOps repos usually don’t have live demos
+      github: "https://github.com/manoj239/AllDevSecops",
     },
     {
       id: 3,
