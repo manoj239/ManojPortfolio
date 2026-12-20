@@ -67,6 +67,18 @@ const TechIcon = ({ type }) => {
         <path d="M10.5 2.661l.54.997-1.797.644 2.409.218.748 1.246.467-1.121 2.077-.208-1.61-.613.426-1.017-1.578.519zm6.905 2.077L13.76 6.182l3.292 1.298.353-.146 3.293-1.298zm-10.51.312l-2.18 1.427 3.675 1.23.486-.204 3.675-1.23zm5.377 1.436l-3.675 1.553v1.36l3.675-1.553zM1.662 6.76v1.36L11 11.35v-1.36zm17.676 0v1.36l9.338 3.23v-1.36zM11 8.12v1.36l3.675 1.553v-1.36zm-9.338 3.23v1.36l9.338 3.23v-1.36zM12 11.35v1.36l3.675 1.553v-1.36zM1.662 14.58v1.36l9.338 3.23v-1.36zm10.51 0v1.36l3.675 1.553v-1.36z" />
       </svg>
     ),
+    prompt: (
+      <span className="text-xs font-bold tracking-wide">PE</span>
+    ),
+    langsmith: (
+      <span className="text-xs font-bold tracking-wide">LS</span>
+    ),
+    ragas: (
+      <span className="text-[0.65rem] font-bold tracking-tight">RAGAS</span>
+    ),
+    github: (
+      <span className="text-sm font-bold tracking-wide">GH</span>
+    ),
   };
   return icons[type] || icons.api;
 };

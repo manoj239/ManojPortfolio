@@ -6,6 +6,7 @@ const technologies = [
   // === Generative AI & Agentic AI ===
   { name: "Generative AI", icon: "ai", color: "from-violet-500 to-purple-600" },
   { name: "Agentic AI", icon: "agent", color: "from-fuchsia-500 to-pink-600" },
+  { name: "Prompt Engineering", icon: "prompt", color: "from-violet-500 to-indigo-600" },
   { name: "LangChain", icon: "langchain", color: "from-green-500 to-emerald-600" },
   { name: "LangGraph", icon: "langgraph", color: "from-blue-500 to-cyan-600" },
   { name: "CrewAI", icon: "crewai", color: "from-orange-500 to-red-500" },
@@ -25,7 +26,13 @@ const technologies = [
   { name: "Linux", icon: "linux", color: "from-yellow-500 to-orange-600" },
   { name: "Bash", icon: "bash", color: "from-gray-600 to-gray-800" },
 
-  // === Observability ===
+  // === Version Control ===
+  { name: "Git", icon: "git", color: "from-orange-500 to-red-600" },
+  { name: "GitHub", icon: "github", color: "from-gray-600 to-gray-900" },
+
+  // === AI Evaluation & Observability ===
+  { name: "LangSmith", icon: "langsmith", color: "from-indigo-500 to-purple-600" },
+  { name: "RAGAS", icon: "ragas", color: "from-teal-500 to-emerald-600" },
   { name: "Grafana", icon: "grafana", color: "from-orange-400 to-yellow-500" },
 ];
 
