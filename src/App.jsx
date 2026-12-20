@@ -10,6 +10,7 @@ import Technologies from "./components/Technologies";
 import About from "./components/About";
 import Footer from "./components/Footer";
 import Experience from "./components/Experience";
+import Resume from "./components/Resume";
 
 const Portfolio = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -91,6 +92,9 @@ const Portfolio = () => {
 
       {/* Technologies Section */}
       <Technologies darkMode={darkMode} visibleElements={visibleElements} />
+
+      {/* Resume Section */}
+      <Resume darkMode={darkMode} visibleElements={visibleElements} />
 
       {/* About Section */}
       <About darkMode={darkMode} visibleElements={visibleElements} />

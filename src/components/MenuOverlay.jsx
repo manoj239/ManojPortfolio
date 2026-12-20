@@ -13,21 +13,26 @@ const MenuOverlay = ({ menuOpen, setMenuOpen, scrollToSection }) => {
       </button>
       <nav className="text-center">
         <ul className="space-y-8">
-          {["home", "experience", "projects", "technologies", "about"].map(
-            (section, index) => (
-              <li
-                key={section}
-                className={`animate-fadeInUp delay-${(index + 1) * 100}`}
+          {[
+            "home",
+            "experience",
+            "projects",
+            "technologies",
+            "resume",
+            "about",
+          ].map((section, index) => (
+            <li
+              key={section}
+              className={`animate-fadeInUp delay-${(index + 1) * 100}`}
+            >
+              <button
+                onClick={() => scrollToSection(section)}
+                className="text-white text-5xl font-serif hover:text-amber-300 transition-all duration-300 hover:scale-110 inline-block capitalize"
               >
-                <button
-                  onClick={() => scrollToSection(section)}
-                  className="text-white text-5xl font-serif hover:text-amber-300 transition-all duration-300 hover:scale-110 inline-block capitalize"
-                >
-                  {section}
-                </button>
-              </li>
-            )
-          )}
+                {section}
+              </button>
+            </li>
+          ))}
         </ul>
       </nav>
     </div>
